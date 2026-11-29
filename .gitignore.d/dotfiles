@@ -4,7 +4,6 @@
 
 !/.bash_profile
 !/.bashrc
-!/.harper-dictionary.txt
 !/.inputrc
 !/.profile
 
@@ -17,3 +16,6 @@
 !/.config/git/
 !/.config/git/config
 !/.config/git/ignore
+
+!/.config/harper-ls/
+!/.config/harper-ls/dictionary.txt

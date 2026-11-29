@@ -3,11 +3,16 @@
 .inputrc
 .vimrc
 .zshrc
+algo
+autocmd
 bashrc
+cfilter
 cmd
+config
 DNF5
 eza
 fd
+ftplugin
 fzf
 Ghostty
 gitignore
@@ -16,8 +21,10 @@ hledger
 init
 init.lua
 inputrc
+lgrep
 loclist
 lsp
+lua
 musl
 neovim
 nvim
