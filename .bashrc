@@ -111,7 +111,9 @@ load_config_fzf() {
         --bind 'focus:transform-header:file --brief {}'
         # use '?' to toggle file preview
         --preview-window=hidden --bind '?:toggle-preview'
-        --preview '([[ -f {} ]] && (${_load_config_fzf_bat} || cat {})) || ([[ -d {} ]] && (${_load_config_fzf_eza} | less)) || echo {} 2> /dev/null | head -200'
+        --preview '([[ -f {} ]] && (${_load_config_fzf_bat} || cat {})) || \
+            ([[ -d {} ]] && (${_load_config_fzf_eza} | less)) || \
+            echo {} 2> /dev/null | head -200'
     "
 }
 has_command 'fzf' && load_config_fzf
