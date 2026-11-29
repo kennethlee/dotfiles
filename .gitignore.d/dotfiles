@@ -1,8 +1,6 @@
 *
 !/.gitignore.d/
 !/.gitignore.d/dotfiles
-!/.gitconfig
-!/.gitignore_global
 
 !/.bash_profile
 !/.bashrc
@@ -15,3 +13,7 @@
 !/.config/starship.toml
 !/.config/ghostty/
 !/.config/ghostty/config
+
+!/.config/git/
+!/.config/git/config
+!/.config/git/ignore
