@@ -9,9 +9,9 @@
 !/.harper-dictionary.txt
 !/.inputrc
 !/.profile
-!/.shellcheckrc
 
 !/.config/
+!/.config/shellcheckrc
 !/.config/starship.toml
 !/.config/ghostty/
 !/.config/ghostty/config
