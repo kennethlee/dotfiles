@@ -95,8 +95,11 @@ has_command 'fd' || warn 'fd not found'
 has_command 'fzf' || warn 'fzf not found'
 load_config_fzf() {
     alias fz='fzf'
-    # Unset FZF_CTRL_T_COMMAND + set up fzf key bindings and fuzzy completion
-    FZF_CTRL_T_COMMAND='' eval "$(fzf --bash || true)"
+    # Unset FZF_CTRL_T_COMMAND
+    export FZF_CTRL_T_COMMAND=''
+    # set up fzf key bindings and fuzzy completion
+    _load_config_fzf_bash="$(fzf --bash)" && eval "${_load_config_fzf_bash}"
+    unset _load_config_fzf_bash
 
     _load_config_fzf_fd='fd --type f --hidden --no-require-git --strip-cwd-prefix'
     if command -v fd >/dev/null 2>&1; then
@@ -119,7 +122,11 @@ load_config_fzf() {
 has_command 'fzf' && load_config_fzf
 
 # starship. keep this at the bottom.
-eval "$(starship init bash || true)"
+if command -v starship >/dev/null 2>&1; then
+    _starship_init="$(starship init bash)"
+    eval "${_starship_init}"
+    unset _starship_init
+fi
 
 # ------------------------------------------------------------------------------
 # }}}1
